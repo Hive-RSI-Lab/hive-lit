@@ -1,0 +1,9 @@
+{
+  "name": "lit",
+  "description": "Papers for Claude Code: search arXiv, Semantic Scholar, OpenAlex, OpenReview and Crossref at once, read a paper by section, and check quotes and reference lists against the real text. Python standard library only, no API key.",
+  "author": {"name": "Hivelab"},
+  "homepage": "https://github.com/Hive-RSI-Lab/hive-lit",
+  "repository": "https://github.com/Hive-RSI-Lab/hive-lit",
+  "license": "MIT",
+  "keywords": ["papers", "citations", "arxiv", "literature-review", "fact-checking"]
+}

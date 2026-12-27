@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+"""The lit command when this folder is installed as a Claude Code plugin (a plugin's bin/ goes on PATH)."""
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
+import lit
+sys.exit(lit.main())

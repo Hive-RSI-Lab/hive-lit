@@ -8,9 +8,22 @@ Use it before you cite. It helps you avoid three mistakes: citing a paper that d
 
 It uses only the Python standard library and needs no API keys.
 
+## Use it in Claude Code
+
+In Claude Code, type these two lines. It needs Python 3.9 or newer and no API key.
+
+```
+/plugin marketplace add https://github.com/ihsan-sa/hive
+/plugin install lit@hivelab
+```
+
+Then ask as you normally would, for example "Check that every reference in draft.md exists" or "Find recent papers on abrupt warming in ice cores and read me the methods of the best one". Claude runs the commands below by itself. The `lit` command exists inside Claude Code only; to use it in your own terminal, install it as below.
+
+You don't need the Hive to use it. If it helps you, a star on [the Hive's repo](https://github.com/ihsan-sa/hive) helps others find it.
+
 ## Install
 
-lit needs Python 3.10 or newer, and `pdftotext` from poppler-utils to read PDFs. There is nothing to build.
+lit needs Python 3.9 or newer, and `pdftotext` from poppler-utils to read PDFs. There is nothing to build.
 
 ```
 python3 /path/to/lit/lit.py search "gravitational waves"   # run it where it is
