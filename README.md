@@ -1,5 +1,7 @@
 # lit
 
+A module for [the Hive](https://github.com/ihsan-sa/hive), open-source software that runs a team of AI agents on your own computer.
+
 A command-line tool for ML and AI-safety papers. It searches several sources, fetches the full text, and lets you read a paper by section. It can also check a quote or a reference list against the real paper.
 
 Use it before you cite. It helps you avoid three mistakes: citing a paper that does not exist, giving a claim to the wrong paper, and quoting words the paper does not contain.
